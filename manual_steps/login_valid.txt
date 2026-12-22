@@ -1,0 +1,9 @@
+Test: Valid login shows products page
+URL: https://www.saucedemo.com
+Steps:
+1. Enter the username from APP_USERNAME in the Username field
+2. Enter the password from APP_PASSWORD in the Password field
+3. Click the Login button
+Expected:
+- The page title text "Products" is visible
+- The shopping cart icon is visible

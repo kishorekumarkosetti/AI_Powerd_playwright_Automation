@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "AI: Generate, run & push (current steps file)",
+      "type": "shell",
+      "command": "${command:python.interpreterPath} -m scripts.run_pipeline ${file}",
+      "problemMatcher": []
+    },
+    {
+      "label": "AI: Generate & run only (no push)",
+      "type": "shell",
+      "command": "${command:python.interpreterPath} -m scripts.run_pipeline ${file} --no-push",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run all tests (headed)",
+      "type": "shell",
+      "command": "${command:python.interpreterPath} -m pytest --headed",
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}

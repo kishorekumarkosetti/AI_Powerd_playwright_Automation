@@ -1,0 +1,8 @@
+Test: Invalid login shows error
+URL: https://www.saucedemo.com
+Steps:
+1. Enter "wrong_user" in the Username field
+2. Enter "wrong_pass" in the Password field
+3. Click the Login button
+Expected:
+- An error message containing "do not match" is visible

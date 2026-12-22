@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug pipeline on current steps file",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.run_pipeline",
+      "args": ["${file}", "--no-push"],
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug current test (headed, Playwright Inspector)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["${file}", "--headed"],
+      "env": { "PWDEBUG": "1" },
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

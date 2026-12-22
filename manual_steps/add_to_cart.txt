@@ -1,0 +1,12 @@
+Test: Add product to cart
+URL: https://www.saucedemo.com
+Steps:
+1. Enter "standard_user" in the Username field
+2. Enter "secret_sauce" in the Password field
+3. Click the Login button
+4. Click the Add to cart button for "Sauce Labs Backpack"
+5. Click the shopping cart icon
+Expected:
+- The cart page is displayed
+- "Sauce Labs Backpack" is listed in the cart
+- The cart badge shows 1
