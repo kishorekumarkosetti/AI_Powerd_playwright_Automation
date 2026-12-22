@@ -1,0 +1,11 @@
+Test: Remove product from cart
+URL: https://www.saucedemo.com
+Steps:
+1. Enter "standard_user" in the Username field
+2. Enter "secret_sauce" in the Password field
+3. Click the Login button
+4. Click the Add to cart button for "Sauce Labs Backpack"
+5. Click the Remove button for "Sauce Labs Backpack"
+Expected:
+- The Add to cart button is shown again for "Sauce Labs Backpack"
+- The cart badge is not visible
